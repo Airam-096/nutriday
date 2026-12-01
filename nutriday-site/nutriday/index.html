@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nutriday - Nutrição &amp; Saúde Diária</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg bg-body border-bottom shadow-sm py-2">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#inicio" aria-label="nutriday início">
+          <svg width="165" height="44" viewBox="0 0 330 88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo nutriday">
+            <g transform="translate(8, 4)">
+              <path d="M38 18 A16 16 0 0 1 66 24" fill="none" stroke="#f28c18" stroke-width="4.5" stroke-linecap="round" />
+              <line x1="50" y1="6" x2="50" y2="12" stroke="#f28c18" stroke-width="3.5" stroke-linecap="round" />
+              <line x1="38" y1="9" x2="41" y2="14" stroke="#f28c18" stroke-width="3.5" stroke-linecap="round" />
+              <line x1="62" y1="9" x2="59" y2="14" stroke="#f28c18" stroke-width="3.5" stroke-linecap="round" />
+              <line x1="71" y1="17" x2="66" y2="20" stroke="#f28c18" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M24 14 C16 32, 24 54, 46 58 C44 40, 36 24, 24 14 Z" fill="#2e8537" />
+              <path d="M29 25 C34 36, 39 46, 44 55" fill="none" stroke="#8fd198" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M35 43 L47 56 L76 22 L47 64 Z" fill="#2e8537" />
+              <path d="M47 64 C61 62, 70 50, 71 35" fill="none" stroke="#2e8537" stroke-width="4.5" stroke-linecap="round" />
+            </g>
+            <text x="95" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+              <tspan fill="#2e8537">nutri</tspan><tspan fill="#f28c18">day</tspan>
+            </text>
+            <text x="97" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="currentColor" opacity="0.8">
+              Nutrição &amp; Saúde Diária
+            </text>
+          </svg>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link fw-medium" href="#destaques">Destaques</a></li>
+            <li class="nav-item"><a class="nav-link fw-medium" href="#pilares">Como Montar</a></li>
+            <li class="nav-item"><a class="nav-link fw-medium" href="#receitas">30 Receitas</a></li>
+            <li class="nav-item"><a class="nav-link fw-medium" href="#contato">Contato</a></li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold text-nutri-green" href="#acesso">
+                <i class="bi bi-person-circle me-1"></i><span id="navUserText">Login &amp; Acessibilidade</span>
+              </a>
+            </li>
+            <li class="nav-item ms-lg-1">
+              <button id="themeToggle" class="btn btn-outline-secondary btn-sm d-flex align-items-center gap-2 px-3 py-2 rounded-pill" type="button" aria-label="Alternar tema claro e escuro">
+                <i id="themeIcon" class="bi bi-moon-stars-fill"></i>
+                <span id="themeLabel">Modo Escuro</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="py-5 bg-body-tertiary border-bottom">
+      <div class="container py-lg-3">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <span class="badge rounded-pill badge-nutri-orange px-3 py-2 mb-3">
+              <i class="bi bi-brightness-high-fill me-1"></i> 30 Receitas Saudáveis Práticas
+            </span>
+            <h1 class="display-5 fw-bold mb-3">
+              Comida de verdade, leve e saborosa para <span class="text-nutri-green">todos os dias</span>.
+            </h1>
+            <p class="lead text-body-secondary mb-4">
+              Explore 30 opções equilibradas divididas entre café da manhã, almoço e jantar, com estimativas calóricas por porção, ingredientes simples e passo a passo direto.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#receitas" class="btn btn-nutri btn-lg px-4 rounded-pill shadow-sm">
+                <i class="bi bi-search me-2"></i>Explorar Receitas
+              </a>
+              <a href="#acesso" class="btn btn-outline-secondary btn-lg px-4 rounded-pill">
+                <i class="bi bi-person-lock me-2"></i>Área de Login
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
+              alt="Tigela colorida com vegetais frescos, grãos e ingredientes saudáveis"
+              class="img-fluid rounded-4 shadow hero-img w-100"
+              onerror="this.src='https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80'"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="destaques" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Destaques do Dia a Dia</h2>
+          <p class="text-body-secondary">Combinações práticas para manter energia e saciedade em cada refeição</p>
+        </div>
+        <div id="heroCarousel" class="carousel slide rounded-4 overflow-hidden shadow" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1525351484163-7529414342d8?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Café da manhã saudável com ovos, torrada integral e frutas" />
+              <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-3">
+                <h5 class="fw-bold text-white mb-1">Café da Manhã Energético</h5>
+                <p class="small text-light mb-0">Ovos mexidos, panqueca de banana com aveia, crepioca e overnight oats prontos em minutos.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Prato equilibrado de almoço com proteínas e vegetais" />
+              <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-3">
+                <h5 class="fw-bold text-white mb-1">Almoço Completo e Nutritivo</h5>
+                <p class="small text-light mb-0">Frango grelhado, patinho, salmão ou tilápia combinados com arroz, batata-doce e legumes.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Jantar leve com salada fresca e proteínas magras" />
+              <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-3">
+                <h5 class="fw-bold text-white mb-1">Jantar Leve e Saboroso</h5>
+                <p class="small text-light mb-0">Sopas, saladas completas, wraps integrais e legumes recheados para encerrar bem o dia.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="pilares" class="py-5 bg-body-tertiary border-top border-bottom">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Como Montar Refeições Equilibradas</h2>
+          <p class="text-body-secondary">Quatro princípios simples aplicados nas 30 receitas do nutriday</p>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-3">
+              <div class="card-body">
+                <div class="icon-box mb-3"><i class="bi bi-egg-fried fs-3 text-nutri-green"></i></div>
+                <h5 class="card-title fw-bold">Proteínas de Qualidade</h5>
+                <p class="card-text text-body-secondary small">Ovos, frango, patinho, peixes, iogurte natural e queijo cottage garantem saciedade e manutenção muscular.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-3">
+              <div class="card-body">
+                <div class="icon-box mb-3"><i class="bi bi-flower1 fs-3 text-nutri-green"></i></div>
+                <h5 class="card-title fw-bold">Fibras e Vegetais</h5>
+                <p class="card-text text-body-secondary small">Aveia, arroz integral, brócolis, espinafre, abobrinha e folhas melhoram a digestão e aportam micronutrientes.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-3">
+              <div class="card-body">
+                <div class="icon-box mb-3"><i class="bi bi-droplet-half fs-3 text-nutri-orange"></i></div>
+                <h5 class="card-title fw-bold">Gorduras Boas</h5>
+                <p class="card-text text-body-secondary small">Abacate, salmão e azeite em porções equilibradas auxiliam na absorção de vitaminas e no sabor dos pratos.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-3">
+              <div class="card-body">
+                <div class="icon-box mb-3"><i class="bi bi-clock-history fs-3 text-nutri-orange"></i></div>
+                <h5 class="card-title fw-bold">Constância sem Radicalismo</h5>
+                <p class="card-text text-body-secondary small">O total de calorias e nutrientes ao longo do dia importa mais do que restringir alimentos isoladamente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="receitas" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Catálogo de 30 Receitas Saudáveis</h2>
+          <p class="text-body-secondary">Filtre por refeição ou pesquise pelo nome do prato ou ingrediente</p>
+        </div>
+        <div class="row g-3 align-items-center mb-4">
+          <div class="col-lg-5">
+            <div class="input-group">
+              <span class="input-group-text bg-body"><i class="bi bi-search"></i></span>
+              <input type="search" id="searchInput" class="form-control" placeholder="Buscar receita ou ingrediente (ex: frango, aveia, ovos)..." aria-label="Buscar receita ou ingrediente" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <ul class="nav nav-pills justify-content-lg-end gap-2" id="categoryTabs" role="tablist">
+              <li class="nav-item" role="presentation"><button class="nav-link active rounded-pill" data-category="all" type="button" role="tab">Todas (30)</button></li>
+              <li class="nav-item" role="presentation"><button class="nav-link rounded-pill" data-category="cafe" type="button" role="tab">Café da Manhã (10)</button></li>
+              <li class="nav-item" role="presentation"><button class="nav-link rounded-pill" data-category="almoco" type="button" role="tab">Almoço (10)</button></li>
+              <li class="nav-item" role="presentation"><button class="nav-link rounded-pill" data-category="jantar" type="button" role="tab">Jantar (10)</button></li>
+            </ul>
+          </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <small id="recipeCount" class="text-body-secondary fw-medium">Exibindo 30 receitas</small>
+        </div>
+        <div id="recipesGrid" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
+        <div class="alert alert-success mt-5 mb-0 rounded-4" role="note">
+          <i class="bi bi-info-circle-fill me-2"></i>
+          <strong>Dica nutricional:</strong> Para uma alimentação equilibrada, combine fontes de proteína, carboidratos, gorduras boas e vegetais. As calorias são estimativas por porção individual e podem variar conforme marcas, quantidades e modo de preparo.
+        </div>
+      </div>
+    </section>
+
+    <section id="acesso" class="py-5 bg-body-tertiary border-top">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Área do Usuário, Acessibilidade e Galeria</h2>
+          <p class="text-body-secondary">Acesse sua conta nutriday, personalize a leitura da interface ou explore pratos em carrossel</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+              <div class="card-header bg-body pt-3 px-4 border-bottom">
+                <ul class="nav nav-tabs card-header-tabs" id="userModuleTabs" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-semibold" id="tab-login-btn" data-bs-toggle="tab" data-bs-target="#tab-login" type="button" role="tab" aria-controls="tab-login" aria-selected="true">
+                      <i class="bi bi-box-arrow-in-right me-1"></i> Página de Login
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold" id="tab-a11y-btn" data-bs-toggle="tab" data-bs-target="#tab-a11y" type="button" role="tab" aria-controls="tab-a11y" aria-selected="false">
+                      <i class="bi bi-universal-access-circle me-1"></i> Acessibilidade
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold" id="tab-gallery-btn" data-bs-toggle="tab" data-bs-target="#tab-gallery" type="button" role="tab" aria-controls="tab-gallery" aria-selected="false">
+                      <i class="bi bi-images me-1"></i> Imagens em Carrossel
+                    </button>
+                  </li>
+                </ul>
+              </div>
+              <div class="card-body p-4 p-md-5 tab-content">
+                <div class="tab-pane fade show active" id="tab-login" role="tabpanel" aria-labelledby="tab-login-btn" tabindex="0">
+                  <div class="row align-items-center g-4">
+                    <div class="col-md-5 text-center text-md-start">
+                      <span class="badge badge-nutri-green rounded-pill px-3 py-2 mb-2">Portal nutriday</span>
+                      <h4 class="fw-bold">Entre na sua conta</h4>
+                      <p class="text-body-secondary small">Salve suas preferências de leitura e acesse sua sessão no navegador.</p>
+                      <div class="p-3 rounded-3 bg-body-tertiary border small text-body-secondary">
+                        <i class="bi bi-shield-check text-nutri-green me-1"></i>
+                        Ambiente demonstrativo front-end com validação de campos e sessão local.
+                      </div>
+                    </div>
+                    <div class="col-md-7">
+                      <div id="loggedInPanel" class="d-none text-center p-4 rounded-4 border bg-body-tertiary">
+                        <i class="bi bi-person-check-fill fs-1 text-nutri-green"></i>
+                        <h5 class="fw-bold mt-2 mb-1">Bem-vindo(a), <span id="loggedUserEmail"></span>!</h5>
+                        <p class="small text-body-secondary mb-3">Sua sessão está ativa neste navegador.</p>
+                        <button type="button" id="logoutBtn" class="btn btn-outline-danger btn-sm rounded-pill px-4">
+                          <i class="bi bi-box-arrow-left me-1"></i>Sair da conta
+                        </button>
+                      </div>
+                      <form id="loginForm" class="needs-validation" novalidate>
+                        <div class="mb-3">
+                          <label for="loginEmail" class="form-label fw-medium">E-mail de acesso</label>
+                          <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                            <input type="email" class="form-control" id="loginEmail" required placeholder="aluno@ceub.edu.br" />
+                            <div class="invalid-feedback">Digite um e-mail válido para entrar.</div>
+                          </div>
+                        </div>
+                        <div class="mb-3">
+                          <label for="loginPassword" class="form-label fw-medium">Senha</label>
+                          <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                            <input type="password" class="form-control" id="loginPassword" required minlength="4" placeholder="Mínimo 4 caracteres" />
+                            <button class="btn btn-outline-secondary" type="button" id="togglePasswordBtn" aria-label="Mostrar ou ocultar senha">
+                              <i class="bi bi-eye" id="togglePasswordIcon"></i>
+                            </button>
+                            <div class="invalid-feedback">Informe uma senha com pelo menos 4 caracteres.</div>
+                          </div>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                          <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="rememberLogin" checked />
+                            <label class="form-check-label small" for="rememberLogin">Manter conectado</label>
+                          </div>
+                          <a href="#contato" class="small text-nutri-green text-decoration-none">Precisa de ajuda?</a>
+                        </div>
+                        <button type="submit" class="btn btn-nutri w-100 py-2 rounded-pill">
+                          <i class="bi bi-box-arrow-in-right me-2"></i>Entrar no nutriday
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane fade" id="tab-a11y" role="tabpanel" aria-labelledby="tab-a11y-btn" tabindex="0">
+                  <h4 class="fw-bold mb-2">Preferências de Acessibilidade (WCAG)</h4>
+                  <p class="text-body-secondary small mb-4">Ajuste o tamanho das fontes, o esquema de cores e o contraste para tornar a leitura mais confortável.</p>
+                  <div class="row g-4">
+                    <div class="col-md-6">
+                      <div class="p-3 border rounded-4 h-100">
+                        <h6 class="fw-bold"><i class="bi bi-fonts text-nutri-green me-2"></i>Tamanho da Fonte</h6>
+                    <div class="btn-group w-100" role="group" aria-label="Controles de tamanho de fonte">
+                          <button type="button" id="fontDecreaseBtn" class="btn btn-outline-secondary">A- Diminuir</button>
+                          <button type="button" id="fontResetBtn" class="btn btn-outline-secondary">A Padrão</button>
+                          <button type="button" id="fontIncreaseBtn" class="btn btn-outline-secondary">A+ Aumentar</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="p-3 border rounded-4 h-100">
+                        <h6 class="fw-bold"><i class="bi bi-contrast text-nutri-orange me-2"></i>Tema e Contraste</h6>
+                        <p class="small text-body-secondary">Alterne entre claro/escuro ou ative reforço de contraste.</p>
+                        <div class="d-flex flex-wrap gap-2">
+                          <button type="button" id="a11yThemeBtn" class="btn btn-nutri btn-sm rounded-pill px-3">Alternar Claro / Escuro</button>
+                          <button type="button" id="highContrastBtn" class="btn btn-outline-dark btn-sm rounded-pill px-3">Alto Contraste: Desativado</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane fade" id="tab-gallery" role="tabpanel" aria-labelledby="tab-gallery-btn" tabindex="0">
+                  <h4 class="fw-bold mb-2">Galeria de Pratos em Carrossel</h4>
+                  <p class="text-body-secondary small mb-3">Visualização rápida de combinações nutritivas presentes no cardápio.</p>
+                  <div id="userTabCarousel" class="carousel slide rounded-4 overflow-hidden shadow-sm" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=80" class="d-block w-100 tab-carousel-img" alt="Iogurte natural com aveia e morangos" />
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-2">
+                          <strong class="text-white">Iogurte com Aveia e Morango - 250 kcal</strong>
+                        </div>
+                      </div>
+                      <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=80" class="d-block w-100 tab-carousel-img" alt="Frango grelhado com arroz e brócolis" />
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-2">
+                          <strong class="text-white">Frango Grelhado com Arroz e Brócolis - 480 kcal</strong>
+                        </div>
+                      </div>
+                      <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=1000&q=80" class="d-block w-100 tab-carousel-img" alt="Wrap integral de frango com salada" />
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-2">
+                          <strong class="text-white">Wrap Integral de Frango - 340 kcal</strong>
+                        </div>
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#userTabCarousel" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#userTabCarousel" data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Próximo</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="py-5 border-top">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5">
+              <h2 class="fw-bold mb-2">Envie sua Sugestão ou Dúvida</h2>
+              <p class="text-body-secondary mb-4">Quer sugerir uma nova receita saudável para o nutriday? Preencha o formulário abaixo.</p>
+              <div id="formSuccessAlert" class="alert alert-success d-none rounded-3" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i>Mensagem enviada com sucesso! Obrigado por contribuir com o <strong>nutriday</strong>.
+              </div>
+              <form id="contactForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="userName" class="form-label fw-medium">Nome completo</label>
+                    <input type="text" class="form-control" id="userName" required placeholder="Seu nome" />
+                    <div class="invalid-feedback">Por favor, informe seu nome.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="userEmail" class="form-label fw-medium">E-mail</label>
+                    <input type="email" class="form-control" id="userEmail" required placeholder="voce@exemplo.com" />
+                    <div class="invalid-feedback">Informe um e-mail válido.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="mealPreference" class="form-label fw-medium">Categoria de interesse</label>
+                    <select class="form-select" id="mealPreference" required>
+                      <option value="" selected disabled>Escolha uma opção...</option>
+                      <option value="cafe">Café da Manhã Saudável</option>
+                      <option value="almoco">Almoço Equilibrado</option>
+                      <option value="jantar">Jantar Leve</option>
+                      <option value="geral">Sugestão Geral</option>
+                    </select>
+                    <div class="invalid-feedback">Selecione uma categoria.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="userMessage" class="form-label fw-medium">Mensagem ou receita sugerida</label>
+                    <textarea class="form-control" id="userMessage" rows="4" required placeholder="Descreva os ingredientes ou sua dúvida..."></textarea>
+                    <div class="invalid-feedback">Escreva uma mensagem antes de enviar.</div>
+                  </div>
+                  <div class="col-12 mt-4">
+                    <button type="submit" class="btn btn-nutri px-4 py-2 rounded-pill">
+                      <i class="bi bi-send-fill me-2"></i>Enviar Mensagem
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-body-tertiary border-top py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-5">
+          <span class="fw-bold fs-4 text-nutri-green">nutri</span><span class="fw-bold fs-4 text-nutri-orange">day</span>
+          <p class="small text-body-secondary mt-2 mb-0">
+            Nutrição &amp; Saúde Diária - Conteúdo educativo e informativo. As estimativas calóricas não substituem acompanhamento nutricional individualizado.
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold">Navegação</h6>
+          <ul class="list-unstyled small mb-0 d-flex flex-wrap gap-3">
+            <li><a href="#inicio" class="text-decoration-none text-body-secondary">Início</a></li>
+            <li><a href="#destaques" class="text-decoration-none text-body-secondary">Destaques</a></li>
+            <li><a href="#pilares" class="text-decoration-none text-body-secondary">Como Montar</a></li>
+            <li><a href="#receitas" class="text-decoration-none text-body-secondary">Receitas</a></li>
+            <li><a href="#acesso" class="text-decoration-none text-body-secondary">Login &amp; Acessibilidade</a></li>
+            <li><a href="#contato" class="text-decoration-none text-body-secondary">Contato</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 text-md-end">
+          <div class="d-flex justify-content-md-end gap-3 fs-5 mb-2">
+            <a href="#inicio" class="text-body-secondary" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#inicio" class="text-body-secondary" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://github.com/Airam-096" class="text-body-secondary" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          </div>
+          <small class="text-body-secondary">&copy; 2026 nutriday. Todos os direitos reservados.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="recipeModal" tabindex="-1" aria-labelledby="recipeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow">
+        <div class="modal-header">
+          <div>
+            <span id="modalCategoryBadge" class="badge badge-nutri-green mb-1">Categoria</span>
+            <h5 class="modal-title fw-bold" id="recipeModalLabel">Título da Receita</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImage" src="" alt="" class="img-fluid rounded-3 w-100 mb-3 modal-recipe-img" />
+          <div class="d-flex gap-3 mb-3 small text-body-secondary">
+            <span><i class="bi bi-fire text-nutri-orange me-1"></i><strong id="modalKcal"></strong></span>
+            <span><i class="bi bi-clock text-nutri-green me-1"></i><strong id="modalTime"></strong></span>
+          </div>
+          <h6 class="fw-bold">Ingredientes (porção individual)</h6>
+          <ul id="modalIngredients" class="mb-3"></ul>
+          <h6 class="fw-bold">Modo de Preparo</h6>
+          <ol id="modalSteps" class="mb-0"></ol>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>              <p class="small text-body-secondary">Escala atual: <strong id="fontScaleLabel">100%</strong></p>
+              
