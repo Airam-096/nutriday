@@ -51,5 +51,5 @@ Como Executar
 2. Abra o arquivo index.html diretamente em qualquer navegador moderno.
 3. Mantenha conexão com a internet para o carregamento via CDN do Bootstrap 5, Bootstrap Icons e imagens do Unsplash.
 
-Aviso: As calorias exibidas nas 30 receitas são estimativas por porção individual com finalidade estritamente educativa e informativa, não substituindo acompanhamento nutricional individualizado.
+
 
