@@ -3,7 +3,7 @@ Trabalho de desenvolvimento de interfaces
 https://airam-096.github.io/nutriday/
 nutriday - Nutrição & Saúde Diária
 
-Plataforma web responsiva de receitas e hábitos alimentares saudáveis desenvolvida como Projeto Final da disciplina Desenvolvimento de Interfaces (2/2026) do curso de Engenharia de Software no Centro Universitário de Brasília (CEUB).
+Plataforma web responsiva de receitas e hábitos alimentares saudáveis desenvolvida como Projeto Final 
 
 Sobre o Projeto
 
